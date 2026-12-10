@@ -1,5 +1,4 @@
-Pubspec
- · YAML
+
 name: pdf_notes
 description: PDF reader with page colors (stage 1).
 publish_to: "none"
