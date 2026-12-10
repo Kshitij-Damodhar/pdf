@@ -517,7 +517,9 @@ class InkToolbar extends StatelessWidget {
           elevation: 4,
           child: SafeArea(
             top: false,
-            child: SingleChildScrollView(
+            child: SizedBox(
+              height: 60,
+              child: SingleChildScrollView(
               scrollDirection: Axis.horizontal,
               child: Row(
                 children: [
@@ -558,6 +560,7 @@ class InkToolbar extends StatelessWidget {
                   const SizedBox(width: 8),
                 ],
               ),
+            ),
             ),
           ),
         );
